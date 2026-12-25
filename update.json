@@ -1,0 +1,22 @@
+{
+  "package": {
+    "downloadUrlList_armeabi-v7a": [
+      "https://raw.githubusercontent.com/majed6222/noctreel-releases/main/Noctreel-armeabi-v7a.apk"
+    ],
+    "downloadUrlList_arm64-v8a": [
+      "https://raw.githubusercontent.com/majed6222/noctreel-releases/main/Noctreel-arm64-v8a.apk"
+    ],
+    "downloadUrlList_x86": [
+      "https://raw.githubusercontent.com/majed6222/noctreel-releases/main/Noctreel-x86.apk"
+    ],
+    "downloadUrl": "https://raw.githubusercontent.com/majed6222/noctreel-releases/main/Noctreel-armeabi-v7a.apk"
+  },
+  "0.1.1": {
+    "versionCode": 2,
+    "changelog": [
+      "New home screen with large video cards and an icon menu",
+      "Noctreel fonts and icons",
+      "Updates arrive on the TV"
+    ]
+  }
+}
