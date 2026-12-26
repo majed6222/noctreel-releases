@@ -11,12 +11,15 @@
     ],
     "downloadUrl": "https://raw.githubusercontent.com/majed6222/noctreel-releases/main/Noctreel-armeabi-v7a.apk"
   },
-  "0.1.1": {
-    "versionCode": 2,
+  "0.1.2": {
+    "versionCode": 3,
     "changelog": [
-      "New home screen with large video cards and an icon menu",
-      "Noctreel fonts and icons",
-      "Updates arrive on the TV"
+      "New player with clear buttons",
+      "Quality panel for video and audio",
+      "More panel with all video options",
+      "Bigger cards in the first row",
+      "Red line shows how much you have watched",
+      "Sections open faster when you return to them"
     ]
   }
 }
