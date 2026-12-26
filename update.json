@@ -11,14 +11,14 @@
     ],
     "downloadUrl": "https://raw.githubusercontent.com/majed6222/noctreel-releases/main/Noctreel-armeabi-v7a.apk"
   },
-  "0.1.4": {
-    "versionCode": 5,
+  "0.1.5": {
+    "versionCode": 6,
     "changelog": [
-      "The video stays visible in the upper half above the suggestions",
-      "New search with large keys, a Bangla keyboard, topics and voice",
-      "New subtitle styles, sizes and positions",
-      "Ask: summary, key moments and questions with your own Gemini key",
-      "Speed is now in the More panel"
+      "Bangla typing by sound in search: ami gan gai becomes Bangla",
+      "AI subtitles: Bangla, English, or both together",
+      "English subtitles are no longer limited to one channel",
+      "Ask reads the subtitles first instead of watching the whole video",
+      "New Speed list and a new look for comments and settings lists"
     ]
   }
 }
