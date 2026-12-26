@@ -11,15 +11,16 @@
     ],
     "downloadUrl": "https://raw.githubusercontent.com/majed6222/noctreel-releases/main/Noctreel-armeabi-v7a.apk"
   },
-  "0.1.2": {
-    "versionCode": 3,
+  "0.1.3": {
+    "versionCode": 4,
     "changelog": [
-      "New player with clear buttons",
-      "Quality panel for video and audio",
-      "More panel with all video options",
-      "Bigger cards in the first row",
-      "Red line shows how much you have watched",
-      "Sections open faster when you return to them"
+      "A recommended video plays at the top of the page",
+      "The video of the selected card plays in the card",
+      "Large cards in all rows, with a card size setting",
+      "Channel, Description and Subscribe buttons in the player",
+      "The video stays visible above the suggestions",
+      "Quality has Video and Audio tabs",
+      "Labels for 4K, HDR and Dolby Audio"
     ]
   }
 }
