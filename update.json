@@ -11,14 +11,15 @@
     ],
     "downloadUrl": "https://raw.githubusercontent.com/majed6222/noctreel-releases/main/Noctreel-armeabi-v7a.apk"
   },
-  "0.1.8": {
-    "versionCode": 9,
+  "0.1.9": {
+    "versionCode": 10,
     "changelog": [
-      "Home and Music no longer get dark when you do nothing",
-      "Videos should start sooner: they are prepared while you stay on a card",
-      "The Bangla meaning of lyrics comes sooner and stays closer to the words",
-      "The line being sung is easier to see",
-      "Quiet screen is fully black, small fixes in Music"
+      "All videos are about equally loud (Quality, Audio)",
+      "Sound styles for videos and music: Rich, Clear voice, More bass, Night",
+      "Lyrics must be of the same singer, and a Wrong lyrics button",
+      "Artist mixes show the photo of the artist",
+      "No news in Music",
+      "The next video is prepared in the player"
     ]
   }
 }
