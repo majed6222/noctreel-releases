@@ -11,14 +11,14 @@
     ],
     "downloadUrl": "https://raw.githubusercontent.com/majed6222/noctreel-releases/main/Noctreel-armeabi-v7a.apk"
   },
-  "0.1.6": {
-    "versionCode": 7,
+  "0.1.7": {
+    "versionCode": 8,
     "changelog": [
-      "AI Bangla subtitles should no longer stop after the first lines",
-      "Round channel logo, with icons for Description and Subscribe",
-      "New icon menu: the name shows only where you stop",
-      "2K and 4K videos keep more ready ahead",
-      "Newest fixes from SmartTube"
+      "New Music section: songs, search, moods and a queue (first version)",
+      "Lyrics that move with the song, with the meaning in Bangla",
+      "Music goes on while you look at other pages",
+      "Play button exactly in the middle",
+      "The first Bangla subtitles should come sooner"
     ]
   }
 }
