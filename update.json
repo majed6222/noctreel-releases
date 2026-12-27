@@ -11,15 +11,14 @@
     ],
     "downloadUrl": "https://raw.githubusercontent.com/majed6222/noctreel-releases/main/Noctreel-armeabi-v7a.apk"
   },
-  "0.1.9": {
-    "versionCode": 10,
+  "0.1.10": {
+    "versionCode": 11,
     "changelog": [
-      "All videos are about equally loud (Quality, Audio)",
-      "Sound styles for videos and music: Rich, Clear voice, More bass, Night",
-      "Lyrics must be of the same singer, and a Wrong lyrics button",
-      "Artist mixes show the photo of the artist",
-      "No news in Music",
-      "The next video is prepared in the player"
+      "Blend songs: the next song starts while this one fades (Music, Sound)",
+      "Sound styles are no longer quieter than Natural",
+      "Artist mixes show the artist, not a film poster",
+      "Newest SmartTube 33.04: links come sooner, fewer stuck videos",
+      "The old bridge option is gone"
     ]
   }
 }
