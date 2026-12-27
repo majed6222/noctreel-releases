@@ -11,14 +11,14 @@
     ],
     "downloadUrl": "https://raw.githubusercontent.com/majed6222/noctreel-releases/main/Noctreel-armeabi-v7a.apk"
   },
-  "0.1.7": {
-    "versionCode": 8,
+  "0.1.8": {
+    "versionCode": 9,
     "changelog": [
-      "New Music section: songs, search, moods and a queue (first version)",
-      "Lyrics that move with the song, with the meaning in Bangla",
-      "Music goes on while you look at other pages",
-      "Play button exactly in the middle",
-      "The first Bangla subtitles should come sooner"
+      "Home and Music no longer get dark when you do nothing",
+      "Videos should start sooner: they are prepared while you stay on a card",
+      "The Bangla meaning of lyrics comes sooner and stays closer to the words",
+      "The line being sung is easier to see",
+      "Quiet screen is fully black, small fixes in Music"
     ]
   }
 }
