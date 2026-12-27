@@ -11,14 +11,15 @@
     ],
     "downloadUrl": "https://raw.githubusercontent.com/majed6222/noctreel-releases/main/Noctreel-armeabi-v7a.apk"
   },
-  "0.1.10": {
-    "versionCode": 11,
+  "0.2.0": {
+    "versionCode": 12,
     "changelog": [
-      "Blend songs: the next song starts while this one fades (Music, Sound)",
-      "Sound styles are no longer quieter than Natural",
-      "Artist mixes show the artist, not a film poster",
-      "Newest SmartTube 33.04: links come sooner, fewer stuck videos",
-      "The old bridge option is gone"
+      "New settings page with a search",
+      "Who is watching: a round picture for each account",
+      "Sign in by scanning a code with the phone",
+      "Music: many more rows and longer rows",
+      "Music: its own history, and AI picks (needs the Gemini key)",
+      "New update page: now, or when you close Noctreel"
     ]
   }
 }
