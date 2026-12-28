@@ -11,15 +11,16 @@
     ],
     "downloadUrl": "https://raw.githubusercontent.com/majed6222/noctreel-releases/main/Noctreel-armeabi-v7a.apk"
   },
-  "0.2.0": {
-    "versionCode": 12,
+  "0.2.2": {
+    "versionCode": 13,
     "changelog": [
-      "New settings page with a search",
-      "Who is watching: a round picture for each account",
-      "Sign in by scanning a code with the phone",
-      "Music: many more rows and longer rows",
-      "Music: its own history, and AI picks (needs the Gemini key)",
-      "New update page: now, or when you close Noctreel"
+      "Lyrics from YouTube Music too, with their source, and wrong ones are refused",
+      "Real photos for more artists",
+      "Import your choices from ReVanced: Settings, Backup and updates",
+      "Use Gemini with an invite code from someone you know",
+      "The remote can play a paused song again",
+      "The Gemini key is encrypted, and backups never have the key or your sign-in",
+      "Backups now have your played songs and Noctreel settings"
     ]
   }
 }
