@@ -11,17 +11,16 @@
     ],
     "downloadUrl": "https://raw.githubusercontent.com/majed6222/noctreel-releases/main/Noctreel-armeabi-v7a.apk"
   },
-  "0.2.4": {
-    "versionCode": 15,
+  "0.2.5": {
+    "versionCode": 16,
     "changelog": [
-      "Artist pages: popular songs, latest releases, all albums, videos and similar artists",
-      "The playing song is a small turning record at the right side of the music page. Press right again to pause",
-      "Up next has songs that fit the playing song and what you listen to",
-      "Only known singers in the artist rows. Letters when there is no sure photo",
-      "New music rows: Your artists, Made for you, New from your artists",
-      "Highest available sound stays for all videos. Please choose it once more",
-      "New video quality choice: Fast start",
-      "Smoother music rows and suggestions"
+      "New artist page: Follow, Share, artist radio, 10 popular songs, all albums, videos and about the artist",
+      "Don't suggest: leave an artist out of the music suggestions. Songs you skip again and again come less",
+      "Smoother music page with the arrow keys",
+      "The record at the side only comes when you have played a song. Continue last queue opens the earlier one",
+      "Settings are simpler: only Noctreel's own pages, in plain words",
+      "Small fixes in live channels, previews and Ask",
+      "SmartTube 33.07 with improvements for live streams"
     ]
   }
 }
