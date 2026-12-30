@@ -11,16 +11,17 @@
     ],
     "downloadUrl": "https://raw.githubusercontent.com/majed6222/noctreel-releases/main/Noctreel-armeabi-v7a.apk"
   },
-  "0.2.5": {
-    "versionCode": 16,
+  "0.2.6": {
+    "versionCode": 17,
     "changelog": [
-      "New artist page: Follow, Share, artist radio, 10 popular songs, all albums, videos and about the artist",
-      "Don't suggest: leave an artist out of the music suggestions. Songs you skip again and again come less",
-      "Smoother music page with the arrow keys",
-      "The record at the side only comes when you have played a song. Continue last queue opens the earlier one",
-      "Settings are simpler: only Noctreel's own pages, in plain words",
-      "Small fixes in live channels, previews and Ask",
-      "SmartTube 33.07 with improvements for live streams"
+      "Live videos: a big LIVE label next to the picture quality. Red is now, grey shows how far you are behind, and Go to live brings you back",
+      "Live videos show no 24-hour length any more",
+      "Playlists: bring yours from Spotify with your phone, or send a CSV file or a list of songs",
+      "Listening stats and Year in Music. The listening time is counted from this version on",
+      "Hold OK on a song: Play next or Add to queue",
+      "Sleep timer for music, also at the end of the song",
+      "Lyrics too early or too late: move them with Later and Sooner, kept for each song",
+      "Back from a music page goes to the button that opened it"
     ]
   }
 }
