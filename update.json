@@ -11,17 +11,11 @@
     ],
     "downloadUrl": "https://raw.githubusercontent.com/majed6222/noctreel-releases/main/Noctreel-armeabi-v7a.apk"
   },
-  "0.2.6": {
-    "versionCode": 17,
+  "0.2.7": {
+    "versionCode": 18,
     "changelog": [
-      "Live videos: a big LIVE label next to the picture quality. Red is now, grey shows how far you are behind, and Go to live brings you back",
-      "Live videos show no 24-hour length any more",
-      "Playlists: bring yours from Spotify with your phone, or send a CSV file or a list of songs",
-      "Listening stats and Year in Music. The listening time is counted from this version on",
-      "Hold OK on a song: Play next or Add to queue",
-      "Sleep timer for music, also at the end of the song",
-      "Lyrics too early or too late: move them with Later and Sooner, kept for each song",
-      "Back from a music page goes to the button that opened it"
+      "Playlists from YouTube in Music: choose from your own account, or send a link from your phone",
+      "Playlists from YouTube are brought up to date when you open them"
     ]
   }
 }
