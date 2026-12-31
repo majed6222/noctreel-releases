@@ -11,11 +11,13 @@
     ],
     "downloadUrl": "https://raw.githubusercontent.com/majed6222/noctreel-releases/main/Noctreel-armeabi-v7a.apk"
   },
-  "0.2.7": {
-    "versionCode": 18,
+  "0.2.8": {
+    "versionCode": 19,
     "changelog": [
-      "Playlists from YouTube in Music: choose from your own account, or send a link from your phone",
-      "Playlists from YouTube are brought up to date when you open them"
+      "A new look for Music: a large card to go on listening, and your playlists beside it",
+      "Playlists and history: large cover at the left, plain list at the right, find a song inside a playlist",
+      "Now playing: Up next, Lyrics and Artist beside the cover. The video and the quiet screen are under More",
+      "Hold OK on a song: go to the artist"
     ]
   }
 }

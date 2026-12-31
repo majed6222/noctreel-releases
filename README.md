@@ -1,6 +1,6 @@
 # Noctreel downloads
 
-Test builds of Noctreel, a personal Android TV app by Majed Bin Mohsin. Current version: 0.2.7.
+Test builds of Noctreel, a personal Android TV app by Majed Bin Mohsin. Current version: 0.2.8.
 
 | TV chip | File |
 | --- | --- |
