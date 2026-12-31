@@ -11,13 +11,13 @@
     ],
     "downloadUrl": "https://raw.githubusercontent.com/majed6222/noctreel-releases/main/Noctreel-armeabi-v7a.apk"
   },
-  "0.2.8": {
-    "versionCode": 19,
+  "0.2.9": {
+    "versionCode": 20,
     "changelog": [
-      "A new look for Music: a large card to go on listening, and your playlists beside it",
-      "Playlists and history: large cover at the left, plain list at the right, find a song inside a playlist",
-      "Now playing: Up next, Lyrics and Artist beside the cover. The video and the quiet screen are under More",
-      "Hold OK on a song: go to the artist"
+      "A new look for the video player: channel, views and date at the top, time and quality below the video line",
+      "Search: the keyboard at the left, larger suggestions beside it",
+      "Settings: a box explains each setting, and Find a setting shows results while you type",
+      "Menu: names and groups when it is open, and your account at the top"
     ]
   }
 }
