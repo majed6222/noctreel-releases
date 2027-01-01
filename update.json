@@ -11,14 +11,11 @@
     ],
     "downloadUrl": "https://raw.githubusercontent.com/majed6222/noctreel-releases/main/Noctreel-armeabi-v7a.apk"
   },
-  "0.3.0": {
-    "versionCode": 21,
+  "0.3.1": {
+    "versionCode": 22,
     "changelog": [
-      "Music: many more artists of Bangladesh have their page, with where they are from, since when, and a text about them",
-      "Sound: your own equalizer with ten bands, and a fuller sound at low volume (Settings, Sound)",
-      "Search: filters for date, length, type and order",
-      "Hide videos by words, and choose what happens when a sponsor part starts (Settings)",
-      "Chapters are parts of the video line, and your account is only in the menu"
+      "Sound: the new Auto style. Say once how your speaker sounds, and songs with too much or too little bass are corrected by themselves",
+      "Sound styles change smoothly, without a tick"
     ]
   }
 }
