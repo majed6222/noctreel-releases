@@ -1,6 +1,6 @@
 # Noctreel downloads
 
-Test builds of Noctreel, a personal Android TV app by Majed Bin Mohsin. Current version: 0.3.1.
+Test builds of Noctreel, a personal Android TV app by Majed Bin Mohsin. Current version: 0.3.2.
 
 | TV chip | File |
 | --- | --- |
@@ -10,4 +10,6 @@ Test builds of Noctreel, a personal Android TV app by Majed Bin Mohsin. Current 
 
 Needs Android 5.0 or later. The app reads `update.json` to find new versions.
 
-Noctreel is based on [SmartTube](https://github.com/yuliskov/SmartTube) (MIT). It is not affiliated with SmartTube, YouTube or Google. Licenses are in `licenses`.
+Copyright © 2026–2027 Majed Bin Mohsin: the name, the logo and design of Noctreel, and the parts written for it.
+
+Noctreel is based on [SmartTube](https://github.com/yuliskov/SmartTube), © 2020–present yuliskov, used under the MIT License. It is not affiliated with SmartTube, YouTube or Google. Licenses are in `licenses`.

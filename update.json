@@ -11,11 +11,13 @@
     ],
     "downloadUrl": "https://raw.githubusercontent.com/majed6222/noctreel-releases/main/Noctreel-armeabi-v7a.apk"
   },
-  "0.3.1": {
-    "versionCode": 22,
+  "0.3.2": {
+    "versionCode": 23,
     "changelog": [
-      "Sound: the new Auto style. Say once how your speaker sounds, and songs with too much or too little bass are corrected by themselves",
-      "Sound styles change smoothly, without a tick"
+      "New: How to use Noctreel and About Noctreel, in Settings, Backup and updates",
+      "Search tells you when nothing came, and Live with HDR looks for both",
+      "Listening stats open again where you left them, and the closed menu marks one item",
+      "Four permissions that Noctreel doesn't need are gone"
     ]
   }
 }
