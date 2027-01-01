@@ -11,13 +11,14 @@
     ],
     "downloadUrl": "https://raw.githubusercontent.com/majed6222/noctreel-releases/main/Noctreel-armeabi-v7a.apk"
   },
-  "0.2.9": {
-    "versionCode": 20,
+  "0.3.0": {
+    "versionCode": 21,
     "changelog": [
-      "A new look for the video player: channel, views and date at the top, time and quality below the video line",
-      "Search: the keyboard at the left, larger suggestions beside it",
-      "Settings: a box explains each setting, and Find a setting shows results while you type",
-      "Menu: names and groups when it is open, and your account at the top"
+      "Music: many more artists of Bangladesh have their page, with where they are from, since when, and a text about them",
+      "Sound: your own equalizer with ten bands, and a fuller sound at low volume (Settings, Sound)",
+      "Search: filters for date, length, type and order",
+      "Hide videos by words, and choose what happens when a sponsor part starts (Settings)",
+      "Chapters are parts of the video line, and your account is only in the menu"
     ]
   }
 }
