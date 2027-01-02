@@ -11,13 +11,13 @@
     ],
     "downloadUrl": "https://raw.githubusercontent.com/majed6222/noctreel-releases/main/Noctreel-armeabi-v7a.apk"
   },
-  "0.3.2": {
-    "versionCode": 23,
+  "0.4.0": {
+    "versionCode": 24,
     "changelog": [
-      "New: How to use Noctreel and About Noctreel, in Settings, Backup and updates",
-      "Search tells you when nothing came, and Live with HDR looks for both",
-      "Listening stats open again where you left them, and the closed menu marks one item",
-      "Four permissions that Noctreel doesn't need are gone"
+      "Mini player: press Back in a video and it goes on in a corner. Hold Back to reach it",
+      "History by year, month and day, for videos and for music",
+      "Bring your older YouTube history from Google with your phone",
+      "Updates show in a slim strip at the top of Home"
     ]
   }
 }
